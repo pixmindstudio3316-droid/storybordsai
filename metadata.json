@@ -1,0 +1,5 @@
+
+{
+  "name": "Gemini Infinite Image Canvas",
+  "description": "An infinite canvas application where users can upload images and edit them using text prompts powered by the Gemini 2.5 Flash Image model. Arrange and connect your creations in a freeform, flowchart-style workspace."
+}
